@@ -50,7 +50,7 @@
     "release:dry": "bash scripts/release.sh patch --dry-run"
   },
   "devDependencies": {
-    "@babel/core": "7.29.0",
+    "@babel/core": "7.29.6",
     "@biomejs/biome": "2.4.10",
     "@types/babel__core": "7.20.5",
     "@types/bun": "1.3.11",
